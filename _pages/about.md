@@ -63,7 +63,7 @@ Mechanistic insights into the unimodal temperature response of terrestrial ecosy
 
 - A novel framework taking causal effects as soft constraints into machine learning models.
 - Causality constraints can enhance the inference reliability of XGBoost algorithm. 
-- Vegetation structure’ effects on TER and corresponding seasonal variations were quantitatively revealed.
+- Vegetation structure’s effects on TER and corresponding seasonal variations were quantitatively revealed.
 - The similarity and difference between two attribution tools (XGBoost, PCMCI) were evaluated.
 </div>
 </div>
